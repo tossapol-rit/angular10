@@ -1,0 +1,27 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: angular10
+  description: test
+  annotations:
+    github.com/project-slug: tossapol-rit/angular10
+    backstage.io/techdocs-ref: dir:.
+  tags:
+    - angular
+    - angular-18
+    
+    - vault
+spec:
+  type: website
+  lifecycle: experimental
+  owner: user:guest
+  system: examples
+  dependsOn:
+    - resource:default/angular10-database
+    - resource:default/angular10-cache
+    - resource:default/angular10-storage
+    - component:default/angular10-api
+    - component:default/angular10-auth
+  consumesApis:
+    - angular10-rest-api
+    - angular10-auth-api
